@@ -66,3 +66,7 @@ No. Family exemptions cover spouses, registered domestic partners and direct lin
 * [Exemption Certificate](https://www.eastbaypsl.com/exemption.html)
 * [Regional PSL Program FAQ](https://www.eastbaypsl.com/faq.html)
 * [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)

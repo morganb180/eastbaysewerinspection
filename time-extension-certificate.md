@@ -67,3 +67,7 @@ Typically 4 to 6 weeks after the Compliance Certificate is issued, provided all 
 * [Buying or Selling a Property](https://www.eastbaypsl.com/selling.html)
 * [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
 * [Berkeley Municipal Code 17.24.080](https://berkeley.municipal.codes/BMC/17.24.080)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)

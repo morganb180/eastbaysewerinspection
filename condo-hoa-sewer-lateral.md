@@ -56,3 +56,7 @@ Ask the HOA for a copy, and email psl@ebmud.com with the HOA name, property addr
 * [Exemption Certificate](https://www.eastbaypsl.com/exemption.html)
 * [Guidelines and Resources](https://www.eastbaypsl.com/guidelines.html)
 * [Berkeley Municipal Code 17.24.080](https://berkeley.municipal.codes/BMC/17.24.080)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)

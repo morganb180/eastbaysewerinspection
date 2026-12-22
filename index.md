@@ -25,4 +25,12 @@ separate program](https://eastbaysewerinspection.com/city/berkeley/)
 | 4. Certificate issued; give it to escrow | EBMUD → seller |
 | Need more time? Time Extension Certificate ($142 + $4,500 refundable deposit) | Buyer or seller |
 
-[Full guide →](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Fees and costs →](https://eastbaysewerinspection.com/sewer-lateral-cost/)
+[EBMUD private sewer lateral compliance: full guide →](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Fees and costs →](https://eastbaysewerinspection.com/sewer-lateral-cost/)
+
+## Guides for East Bay homeowners
+
+- [EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/): when a Compliance Certificate is required, exemptions, deadlines, the verification test and EBMUD fees.
+- [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/): what happens during the camera check, how it differs from the EBMUD verification test, and inspection and replacement costs.
+- [Sewer lateral replacement cost](https://eastbaysewerinspection.com/sewer-lateral-replacement-cost/): published figures, the factors that change a bid, and what a bid should include.
+- [All guides](https://eastbaysewerinspection.com/guides/)
+

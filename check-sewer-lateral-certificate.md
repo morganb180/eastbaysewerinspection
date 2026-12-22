@@ -56,3 +56,7 @@ Yes. EBMUD's PSL website shows each property's address, parcel number, scheduled
 * [Voluntary Compliance Certificate](https://www.eastbaypsl.com/voluntary.html)
 * [Exemption Certificate](https://www.eastbaypsl.com/exemption.html)
 * [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)

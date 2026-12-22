@@ -65,3 +65,7 @@ No. Berkeley runs its own private sewer lateral program under Berkeley Municipal
 * [Regional PSL contacts](https://www.eastbaypsl.com/contacts.html)
 * [Buying or Selling a Property](https://www.eastbaypsl.com/selling.html)
 * [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)

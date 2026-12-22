@@ -1,6 +1,6 @@
 ---
 title: "Contact | East Bay Sewer Inspection"
-description: "Contact East Bay Sewer Inspection about the EBMUD sewer lateral guide, a correction or a listing. We are an independent guide, not EBMUD or a contractor."
+description: "Contact East Bay Sewer Inspection about a correction, a listing or this website. We are an independent directory, not EBMUD or a contractor."
 canonical: https://eastbaysewerinspection.com/contact/
 ---
 
@@ -15,6 +15,10 @@ East Bay Sewer Inspection is a small independent directory and guide. We read ev
 ## Listings
 
 To claim, correct, add or remove a listing, use the [listing request form](https://eastbaysewerinspection.com/list-your-business/).
+
+## EBMUD compliance questions
+
+Questions about EBMUD private sewer lateral compliance, such as when a Compliance Certificate is required, exemptions, deadlines, the verification test and fees, are answered in our guide: [EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/). For how the inspection itself works, see [sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/). If you need a contractor, [request free quotes](https://eastbaysewerinspection.com/quotes/). We connect you with up to 3 licensed contractors on EBMUD's list. They contact you directly.
 
 ## Privacy
 

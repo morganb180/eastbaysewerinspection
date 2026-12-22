@@ -55,3 +55,7 @@ Yes. EBMUD says the lateral work can be done before, during or after the remodel
 * [Changing Water Meter Size](https://www.eastbaypsl.com/meter-change.html)
 * [Regional PSL Program FAQ](https://www.eastbaypsl.com/faq.html)
 * [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
+
+## Related guides
+
+[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)
