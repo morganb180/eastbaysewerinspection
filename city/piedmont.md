@@ -31,6 +31,8 @@ Piedmont is covered by the EBMUD Regional PSL Ordinance. It applies to escrows o
 
 Data last verified 2026-10-12 against EBMUD and Regional PSL program pages.
 
+**Selling in Piedmont?** Piedmont is covered by the EBMUD Regional PSL Ordinance. Read the [EBMUD Private Sewer Lateral (PSL) program guide](https://eastbaysewerinspection.com/ebmud-psl-program/) for how the certificate, verification test, extensions and exemptions work, see [sewer lateral costs and EBMUD fees](https://eastbaysewerinspection.com/sewer-lateral-cost/), or browse [all East Bay sewer lateral guides](https://eastbaysewerinspection.com/guides/).
+
 <!-- ebmud-list:start -->
 ## Which contractors on EBMUD's list are based in Piedmont?
 
@@ -81,4 +83,4 @@ Oakland, Alameda, Albany, Emeryville, Piedmont, El Cerrito, Kensington and Richm
 
 ## Guides
 
-[How the EBMUD program works](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Costs](https://eastbaysewerinspection.com/sewer-lateral-cost/) · [Finding a contractor](https://eastbaysewerinspection.com/contractors/)
+[EBMUD Private Sewer Lateral (PSL) program guide](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral costs and EBMUD fees](https://eastbaysewerinspection.com/sewer-lateral-cost/) · [All East Bay sewer lateral guides](https://eastbaysewerinspection.com/guides/) · [Finding a contractor](https://eastbaysewerinspection.com/contractors/)

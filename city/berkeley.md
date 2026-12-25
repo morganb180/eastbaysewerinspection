@@ -23,6 +23,8 @@ Berkeley is **not** in the EBMUD regional program. It runs its own ([City of Ber
 * **Loans:** interest-free repair loans for eligible low-income owners apply only when the City has found the lateral to be a public nuisance, not for sales or major renovations. Contact PSLProgram@berkeleyca.gov or (510) 981-6423 ([City of Berkeley](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)).
 Checked 2026-11-03 against the City of Berkeley PSL page and Berkeley Municipal Code 17.24.080.
 
+**Comparing programs:** Berkeley runs its own private sewer lateral program, separate from EBMUD's. For the regional rules that apply in nearby East Bay cities, read the [EBMUD Private Sewer Lateral (PSL) program guide](https://eastbaysewerinspection.com/ebmud-psl-program/) for how the certificate, verification test, extensions and exemptions work, see [sewer lateral costs and EBMUD fees](https://eastbaysewerinspection.com/sewer-lateral-cost/), or browse [all East Bay sewer lateral guides](https://eastbaysewerinspection.com/guides/).
+
 <!-- ebmud-list:start -->
 ## Which contractors on EBMUD's list are based in Berkeley?
 
@@ -67,4 +69,4 @@ Berkeley is not in the EBMUD regional program. It runs its own, and a Sewer Late
 
 ## Guides
 
-[How the EBMUD program works](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Costs](https://eastbaysewerinspection.com/sewer-lateral-cost/) · [Finding a contractor](https://eastbaysewerinspection.com/contractors/)
+[EBMUD Private Sewer Lateral (PSL) program guide](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral costs and EBMUD fees](https://eastbaysewerinspection.com/sewer-lateral-cost/) · [All East Bay sewer lateral guides](https://eastbaysewerinspection.com/guides/) · [Finding a contractor](https://eastbaysewerinspection.com/contractors/)
