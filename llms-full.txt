@@ -8,18 +8,18 @@ It is for East Bay home sellers, buyers, agents and escrow officers. It also lis
 - [East Bay sewer lateral guides](https://eastbaysewerinspection.com/guides/): all guides in one place
 
 ## Guides
-- [EBMUD Private Sewer Lateral Compliance: Certificate Guide](https://eastbaysewerinspection.com/ebmud-psl-program/): EBMUD private sewer lateral compliance means EBMUD has issued a Compliance Certificate showing the property's private sewer laterals are leak-free; it is required to close escrow when buying or selling, before final permit sign-off when building or remodeling for more than $100,000, and when changing water meter size, and is issued only after the lateral passes an EBMUD-witnessed verification test (a camera inspection alone is not proof).
+- [EBMUD Private Sewer Lateral Compliance: Certificate Guide](https://eastbaysewerinspection.com/ebmud-psl-program/): when a Compliance Certificate is required (sale, remodel over $100,000, meter size change), how to get one, who is exempt, EBMUD's fees and how long it lasts
 - [EBMUD Sewer Lateral Program: Participating Cities](https://eastbaysewerinspection.com/cities/): participating cities
 - [Sewer Lateral Cost in the East Bay: EBMUD Fees, Repair & Replacement](https://eastbaysewerinspection.com/sewer-lateral-cost/): EBMUD charges $407 for a Compliance Certificate (fees effective July 1, 2026) and contractors set their own prices for inspection, repair and replacement; full EBMUD fee table, what changes a bid, and when the certificate is due in a sale
 - [EBMUD Sewer Lateral Contractor List (41 Contractors)](https://eastbaysewerinspection.com/contractors/): 41 contractors from EBMUD's courtesy list with active CSLB licenses and their services; how to vet
-- [Sewer Lateral Inspection: Camera Check, EBMUD Test & Cost](https://eastbaysewerinspection.com/sewer-lateral-inspection/): A sewer lateral inspection in the East Bay usually has two parts: a plumbing contractor's video camera (CCTV) check of the lateral, then an air or water pressure test (the verification test) witnessed by an EBMUD inspector; only a passed verification test leads to a Compliance Certificate, and EBMUD charges $407 for the certificate, which includes witnessing one test.
-- [Sewer Lateral Replacement Cost in the East Bay (EBMUD)](https://eastbaysewerinspection.com/sewer-lateral-replacement-cost/): published fees, cost factors and what a bid should include
-- [Who Is Responsible for the Sewer Lateral? East Bay City Rules](https://eastbaysewerinspection.com/sewer-lateral-responsibility/)
-- [EBMUD Time Extension Certificate: $4,500 Deposit & 180 Days](https://eastbaysewerinspection.com/time-extension-certificate/)
-- [Sewer Lateral Exemptions: Inheritance, Trusts, Divorce (EBMUD)](https://eastbaysewerinspection.com/sewer-lateral-exemptions/)
-- [Selling or Buying a Condo: EBMUD Sewer Lateral & HOA Rules](https://eastbaysewerinspection.com/condo-hoa-sewer-lateral/)
-- [Does This House Have a Sewer Lateral Certificate? How to Check](https://eastbaysewerinspection.com/check-sewer-lateral-certificate/)
-- [Remodeling Over $100,000? The EBMUD Sewer Lateral Rule](https://eastbaysewerinspection.com/remodeling-sewer-lateral-certificate/)
+- [Sewer Lateral Inspection: Camera Check, EBMUD Test & Cost](https://eastbaysewerinspection.com/sewer-lateral-inspection/): the contractor's camera check versus the EBMUD-witnessed pressure test, how to prepare, what fails a test and what EBMUD charges
+- [Sewer Lateral Replacement Cost in the East Bay (EBMUD)](https://eastbaysewerinspection.com/sewer-lateral-replacement-cost/): no official current price exists; the only published estimate is Oakland's 2018 figure of about $4,000 to $6,000; what changes a bid, what a bid should include and Berkeley loans
+- [Who Is Responsible for the Sewer Lateral? East Bay City Rules](https://eastbaysewerinspection.com/sewer-lateral-responsibility/): which part of the lateral owners must certify in Oakland, Alameda, Albany, Emeryville, Piedmont, El Cerrito, Kensington, Richmond Annex and Berkeley, with permit contacts
+- [EBMUD Time Extension Certificate: $4,500 Deposit & 180 Days](https://eastbaysewerinspection.com/time-extension-certificate/): close before the lateral passes with a $142 fee and a $4,500 refundable deposit; 180 days to comply, how refunds work and Berkeley's different extension
+- [Sewer Lateral Exemptions: Inheritance, Trusts, Divorce (EBMUD)](https://eastbaysewerinspection.com/sewer-lateral-exemptions/): exempt title transfers (inheritance, living trusts, divorce, spouse, parent and child), who doesn't qualify, septic and pressurized laterals, and how to apply
+- [Selling or Buying a Condo: EBMUD Sewer Lateral & HOA Rules](https://eastbaysewerinspection.com/condo-hoa-sewer-lateral/): who certifies the lateral in a condo or townhome, the HOA Statement of Responsibility, what sellers and buyers need, and Berkeley's rule
+- [Does This House Have a Sewer Lateral Certificate? How to Check](https://eastbaysewerinspection.com/check-sewer-lateral-certificate/): look up any property on EBMUD's public site, how long certificates last (20 or 7 years), older Alameda and Albany certificates and voluntary certificates
+- [Remodeling Over $100,000? The EBMUD Sewer Lateral Rule](https://eastbaysewerinspection.com/remodeling-sewer-lateral-certificate/): remodels over $100,000 in the EBMUD area need a Compliance Certificate before final permit sign-off; steps, meter changes and Berkeley's different rule
 
 ## About
 - [About East Bay Sewer Inspection](https://eastbaysewerinspection.com/about/)
@@ -34,7 +34,7 @@ It is for East Bay home sellers, buyers, agents and escrow officers. It also lis
 - [Sitemap](https://eastbaysewerinspection.com/sitemap.xml)
 
 ## Guides
-- [EBMUD Private Sewer Lateral Compliance: Certificate Guide](https://eastbaysewerinspection.com/ebmud-psl-program/): EBMUD private sewer lateral compliance means EBMUD has issued a Compliance Certificate showing the property's private sewer laterals are leak-free; it is required to close escrow when buying or selling, before final permit sign-off when building or remodeling for more than $100,000, and when changing water meter size, and is issued only after the lateral passes an EBMUD-witnessed verification test (a camera inspection alone is not proof).
+- [EBMUD Private Sewer Lateral Compliance: Certificate Guide](https://eastbaysewerinspection.com/ebmud-psl-program/): when a Compliance Certificate is required (sale, remodel over $100,000, meter size change), how to get one, who is exempt, EBMUD's fees and how long it lasts
 - [EBMUD Sewer Lateral Program: Participating Cities](https://eastbaysewerinspection.com/cities/)
 - [Sewer Lateral Cost in the East Bay: EBMUD Fees, Repair & Replacement](https://eastbaysewerinspection.com/sewer-lateral-cost/): EBMUD charges $407 for a Compliance Certificate (fees effective July 1, 2026) and contractors set their own prices for inspection, repair and replacement; full EBMUD fee table, what changes a bid, and when the certificate is due in a sale
 - [EBMUD Sewer Lateral Contractor List (41 Contractors)](https://eastbaysewerinspection.com/contractors/)
@@ -62,4 +62,4 @@ It is for East Bay home sellers, buyers, agents and escrow officers. It also lis
 
 ## Get free quotes
 
-- [Get free quotes](https://eastbaysewerinspection.com/quotes/): Connects you with up to 3 nearby licensed contractors on EBMUD's PSL contractor list (active CSLB licence) near a ZIP code (or a chosen listing plus the 2 nearest others). They contact you directly. Available where the EBMUD sewer lateral rule applies: Oakland, Alameda, Albany, Berkeley, Emeryville, Piedmont, El Cerrito, Kensington and the Richmond Annex.
+- [Get free quotes](https://eastbaysewerinspection.com/quotes/): Connects you with up to 3 nearby licensed contractors on EBMUD's PSL contractor list (active CSLB license) near a ZIP code (or a chosen listing plus the 2 nearest others). They contact you directly. Available where the EBMUD sewer lateral rule applies: Oakland, Alameda, Albany, Berkeley, Emeryville, Piedmont, El Cerrito, Kensington and the Richmond Annex.

@@ -4,58 +4,41 @@ description: "East Bay homeowners remodeling over $100,000 need an EBMUD sewer l
 canonical: https://eastbaysewerinspection.com/remodeling-sewer-lateral-certificate/
 ---
 
-# Remodeling over $100,000: when you need a sewer lateral certificate
+# Sewer lateral rules for remodels over $100,000
 
-> Last updated 2026-11-03. Checked against the official sources listed at the end of this page.
+If your project costs more than **$100,000**, you need an EBMUD Compliance Certificate before the city signs off on your permit. You can do the sewer work before, during or after the remodel.
 
-Reviewed by East Bay Sewer Inspection staff
+Updated Dec 25, 2026
 
-**Quick answer:** In the EBMUD program area, a building or remodeling project over $100,000 needs a sewer lateral Compliance Certificate before the city's final permit sign-off. The lateral work can happen before, during or after the remodel, but the certificate must reach the permitting agency before final sign-off. Changing your water meter size is a separate trigger.
+This applies in EBMUD's program area. Berkeley has its own rule, below.
 
-## When is the certificate due?
+## Steps
 
-The certificate must be in hand, and a copy given to the city or county permit staff, **before final inspection and permit sign-off**. EBMUD says the lateral work "can be done before, after, or during the building/remodeling work at your discretion" ([Building or Remodeling](https://www.eastbaypsl.com/building.html)). If the home already has a certificate, check its expiry date with EBMUD ([how to check](https://eastbaysewerinspection.com/check-sewer-lateral-certificate/)).
+1. **Check for an existing certificate.** If it [hasn't expired](https://eastbaysewerinspection.com/check-sewer-lateral-certificate/), you may be done.
+2. **Have a contractor inspect the lateral.** The camera check should also look for a gas line bored through the pipe. If you suspect one, call PG&E at (800) 743-5000.
+3. **Get city permits** before any lateral work. Emeryville requires one even if nothing needs repair.
+4. **Repair or replace** the pipe if needed.
+5. **Book the EBMUD test** and pay the $407 [certificate fee](https://www.eastbaypsl.com/fees.html).
+6. **Give the certificate to your permit office** before final inspection.
 
-## What are the steps?
+Source: EBMUD, [Building or Remodeling](https://www.eastbaypsl.com/building.html).
 
-From EBMUD's [Building or Remodeling guidelines](https://www.eastbaypsl.com/building.html):
+In Alameda and Albany you certify only the part on your lot. Elsewhere it's the whole pipe to the public main. See [who is responsible](https://eastbaysewerinspection.com/sewer-lateral-responsibility/).
 
-1. **B1. Have a plumbing contractor check the lateral** for leaks and defects. A camera (CCTV) review should also look for a gas line cross bore. Call PG&E at (800) 743-5000 if you suspect one.
-2. **B2. Get city permits** before any lateral work. In Emeryville this step is required even if no repair or replacement is done.
-3. **B3. Repair or replace** the lateral if needed.
-4. **B4. Schedule the EBMUD verification test** online and pay the Compliance Certificate fee ($407 as of July 1, 2026, per [EBMUD fees](https://www.eastbaypsl.com/fees.html)). Your contractor sets up the air or water pressure test and EBMUD witnesses it.
-5. **B5. Pass and print** the certificate.
-6. **B6. Give a copy to the permitting agency** before final sign-off.
+## Changing your water meter size
 
-## Do I need to certify the whole lateral?
+A larger or smaller meter also triggers the rule, whatever your project costs. Send the certificate to EBMUD's New Business Office to finish your [water service application](https://www.eastbaypsl.com/meter-change.html).
 
-In Oakland, Piedmont, Emeryville, El Cerrito, Kensington and Richmond Annex, the owner is responsible for the whole lateral to the public main. In Alameda and Albany, it's the upper lateral only ([FAQ](https://www.eastbaypsl.com/faq.html)). See [who is responsible in each city](https://eastbaysewerinspection.com/sewer-lateral-responsibility/).
+## Remodeling in Berkeley
 
-## Changing my water meter size
+Berkeley wants its Sewer Lateral Certificate before it issues a building permit for a major remodel. If the pipe can't be tested first, ask for a deferral in your plan-check response. You'd get the permit, but it won't be finalized until you have the certificate ([City of Berkeley](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)).
 
-Increasing or decreasing your water meter size is also a trigger. Submit the Compliance Certificate (or Exemption Certificate) to EBMUD's New Business Office to finalize the Water Service Application ([Changing Water Meter Size](https://www.eastbaypsl.com/meter-change.html); [Exemption Certificate](https://www.eastbaypsl.com/exemption.html)).
-
-## Berkeley remodels
-
-Berkeley requires a Sewer Lateral Certificate before a building permit is issued for major construction such as remodels. Where testing or repair isn't possible before construction, or replacing the lateral is part of the project, you can ask for a deferral in your plan-check response. If approved, the permit is issued but not finalized, and no Certificate of Occupancy is issued, until the certificate is obtained ([City of Berkeley PSL](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)).
-
-## Frequently asked questions
-
-**Does a kitchen remodel trigger the EBMUD sewer lateral rule?**
-
-Only if the building or remodeling work exceeds $100,000. Then a Compliance Certificate is needed before the city's final permit sign-off.
-
-**Can I do the sewer lateral work after the remodel?**
-
-Yes. EBMUD says the lateral work can be done before, during or after the remodel, but the certificate must be given to the permitting agency before final sign-off.
-
-## Sources
-
-* [Building or Remodeling ($100,000+)](https://www.eastbaypsl.com/building.html)
-* [Changing Water Meter Size](https://www.eastbaypsl.com/meter-change.html)
-* [Regional PSL Program FAQ](https://www.eastbaypsl.com/faq.html)
-* [City of Berkeley: Private Sewer Lateral](https://berkeleyca.gov/city-services/streets-sidewalks-sewers-and-utilities/private-sewer-lateral)
+**Need a sewer lateral inspection or repair?** We connect you with up to 3 nearby licensed contractors on EBMUD's list. They contact you directly. [Get free quotes](https://eastbaysewerinspection.com/quotes/)
 
 ## Related guides
 
-[EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/) · [Sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/) · [All guides](https://eastbaysewerinspection.com/guides/)
+- [How EBMUD compliance works](https://eastbaysewerinspection.com/ebmud-psl-program/)
+- [What a sewer lateral costs](https://eastbaysewerinspection.com/sewer-lateral-cost/)
+- [What happens in an inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/)
+
+Sources are linked where they are used. General information, not legal advice.
