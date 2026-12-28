@@ -16,9 +16,7 @@ East Bay Sewer Inspection is a small independent directory and guide. We read ev
 
 To claim, correct, add or remove a listing, use the [listing request form](https://eastbaysewerinspection.com/list-your-business/).
 
-## EBMUD compliance questions
-
-Questions about EBMUD private sewer lateral compliance, such as when a Compliance Certificate is required, exemptions, deadlines, the verification test and fees, are answered in our guide: [EBMUD private sewer lateral compliance](https://eastbaysewerinspection.com/ebmud-psl-program/). For how the inspection itself works, see [sewer lateral inspection](https://eastbaysewerinspection.com/sewer-lateral-inspection/). If you need a contractor, [request free quotes](https://eastbaysewerinspection.com/quotes/). We connect you with up to 3 licensed contractors on EBMUD's list. They contact you directly.
+For EBMUD private sewer lateral compliance, see our [EBMUD compliance guide](https://eastbaysewerinspection.com/ebmud-psl-program/).
 
 ## Privacy
 
